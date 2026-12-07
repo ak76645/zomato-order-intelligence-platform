@@ -67,3 +67,42 @@ def clean_orders(df, return_log=False):
     _log(log, "after step 4 (impossible)", df)
 
     return (df, log) if return_log else df
+
+
+# ---------------------------------------------------------------------------
+# Task 4: outlier flag and training-only imputation
+# ---------------------------------------------------------------------------
+NUMERIC_IMPUTE_COLS = ["distance_km", "prep_time_min", "rider_load"]
+
+
+def flag_outliers(train, test):
+    """Add is_value_outlier (1 if order_value_inr is outside the IQR fences).
+
+    Q1 and Q3 are computed on the training set only. Rows are flagged, never removed.
+    """
+    q1, q3 = train["order_value_inr"].quantile([0.25, 0.75])
+    iqr = q3 - q1
+    lo, hi = q1 - 1.5 * iqr, q3 + 1.5 * iqr
+    train = train.copy()
+    test = test.copy()
+    for d in (train, test):
+        d["is_value_outlier"] = (
+            (d["order_value_inr"] < lo) | (d["order_value_inr"] > hi)
+        ).astype(int)
+    return train, test, {"q1": q1, "q3": q3, "lower": lo, "upper": hi}
+
+
+def impute_train_test(train, test):
+    """Medians (numeric) and mode (weather) learned on train, applied to both.
+
+    Any remaining missing value in the imputed columns is filled with zero afterwards.
+    """
+    medians = {c: float(train[c].median()) for c in NUMERIC_IMPUTE_COLS}
+    weather_mode = train["weather"].mode().iloc[0]
+    train_i, test_i = train.copy(), test.copy()
+    for d in (train_i, test_i):
+        for c, m in medians.items():
+            d[c] = d[c].fillna(m)
+        d["weather"] = d["weather"].fillna(weather_mode)
+        d[NUMERIC_IMPUTE_COLS] = d[NUMERIC_IMPUTE_COLS].fillna(0)
+    return train_i, test_i, {"medians": medians, "weather_mode": weather_mode}
