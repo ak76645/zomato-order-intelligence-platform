@@ -49,6 +49,18 @@ print("missing after imputation: train", int(train_i[
       "| test", int(test_i[
     ["distance_km", "prep_time_min", "rider_load", "weather"]].isna().sum().sum()))
 
+COUNT_COLS = ["distance_km", "prep_time_min", "rider_load", "weather"]
+
+
+def _miss(*dfs):
+    return int(sum(d[COUNT_COLS].isna().sum().sum() for d in dfs))
+
+
+log.append({"step": "after task 4 outlier flag (train + test, rows kept)",
+            "rows": len(train) + len(test), "missing_cells": _miss(train, test)})
+log.append({"step": "after task 4 imputation (train + test)",
+            "rows": len(train_i) + len(test_i), "missing_cells": _miss(train_i, test_i)})
+
 # ---- report ----------------------------------------------------------------
 lines = ["# Part A: Data audit", "", "## Cleaning-step log", "",
          "| Step | Rows | Missing cells |", "|---|---|---|"]

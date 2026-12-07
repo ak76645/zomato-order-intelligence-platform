@@ -9,6 +9,8 @@
 | after step 2 (strings) | 12,000 | 1,440 |
 | after step 3 (types) | 12,000 | 1,440 |
 | after step 4 (impossible) | 11,960 | 1,437 |
+| after task 4 outlier flag (train + test, rows kept) | 11,960 | 1,437 |
+| after task 4 imputation (train + test) | 11,960 | 0 |
 
 ## Split, outlier flag and imputation
 
