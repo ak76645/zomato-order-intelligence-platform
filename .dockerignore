@@ -7,3 +7,4 @@ venv/
 chroma_store/
 logs/
 .DS_Store
+.pytest_cache/
