@@ -24,3 +24,14 @@
 - Test ROC-AUC: 0.7623
 - Test PR-AUC: 0.2368
 - Test cost: 705
+
+
+## Pruned Decision Tree
+- Best parameters: `{'model__ccp_alpha': 0.0, 'model__max_depth': 5, 'model__min_samples_leaf': 25}`
+- Cross-validation PR-AUC: 0.1615
+- Test threshold: 0.50
+- Test precision: 0.1284
+- Test recall: 0.6624
+- Test F1: 0.2151
+- Test ROC-AUC: 0.7302
+- Test PR-AUC: 0.1886
