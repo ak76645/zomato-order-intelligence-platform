@@ -12,3 +12,4 @@ logs/predictions.jsonl
 models/*.joblib
 models/*.pkl
 models/*.pth
+models/*.json
