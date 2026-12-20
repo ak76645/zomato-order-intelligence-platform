@@ -40,3 +40,13 @@
 | Ridge | {'model__alpha': np.float64(1.0)} | 5.2347 | 5.3678 |
 | Lasso | {'model__alpha': np.float64(0.01)} | 5.2328 | 5.3632 |
 | ElasticNet | {'model__alpha': np.float64(0.001), 'model__l1_ratio': 0.8} | 5.2345 | 5.3672 |
+
+
+## Random Forest OOB Evaluation
+- Trees: 250
+- Minimum samples per leaf: 2
+- OOB RMSE: 5.3328
+- OOB R2: 0.8658
+- Test RMSE: 5.4380
+- Test R2: 0.8641
+- OOB metrics use training rows not included in each tree's bootstrap sample.
