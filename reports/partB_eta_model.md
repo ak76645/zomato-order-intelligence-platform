@@ -30,3 +30,13 @@
 | delivery_time_min | Target | Value being predicted |
 | cancelled | Excluded | Outcome information; leakage |
 | refund_issued | Excluded | Post-order outcome; leakage |
+
+## Tasks 3-4: k-NN and linear model comparisons
+
+| Model | Best parameters | CV RMSE | Test RMSE |
+|---|---|---:|---:|
+| k-NN | {'model__n_neighbors': 15} | 7.2266 | 7.3111 |
+| Linear Regression | default | N/A | 5.3678 |
+| Ridge | {'model__alpha': np.float64(1.0)} | 5.2347 | 5.3678 |
+| Lasso | {'model__alpha': np.float64(0.01)} | 5.2328 | 5.3632 |
+| ElasticNet | {'model__alpha': np.float64(0.001), 'model__l1_ratio': 0.8} | 5.2345 | 5.3672 |
