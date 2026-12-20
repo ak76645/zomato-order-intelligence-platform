@@ -11,3 +11,6 @@ httpx==0.29.0
 pytest==9.2.0
 pydantic==2.14.4
 xgboost==3.4.1
+imbalanced-learn==0.14.2
+shap==0.54.1
+torch==2.16.0
