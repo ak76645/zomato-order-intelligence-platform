@@ -50,3 +50,13 @@
 - Test RMSE: 5.4380
 - Test R2: 0.8641
 - OOB metrics use training rows not included in each tree's bootstrap sample.
+
+## Final ETA Pipeline Artifact
+
+- Model: `models/eta_pipeline.joblib`
+- Algorithm: Lasso Regression
+- Alpha: 0.01
+- Training rows: 9,568
+- Input features: 13
+- Artifact size: 0.005 MB
+- SHA-256: `0618f1276b84327087207bad445bcb7ed0556a164ff29bed9682d974f2a9e8ea`
