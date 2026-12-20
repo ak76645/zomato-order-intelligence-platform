@@ -8,8 +8,3 @@ __pycache__/
 *.ipynb
 chroma_store/
 logs/predictions.jsonl
-
-models/*.joblib
-models/*.pkl
-models/*.pth
-models/*.json

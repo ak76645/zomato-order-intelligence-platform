@@ -1,0 +1,6 @@
+{
+  "threshold": 0.8000000000000002,
+  "false_negative_cost": 5,
+  "false_positive_cost": 1,
+  "selection_method": "5-fold stratified out-of-fold training predictions"
+}
