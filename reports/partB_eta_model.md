@@ -60,3 +60,15 @@
 - Input features: 13
 - Artifact size: 0.005 MB
 - SHA-256: `0618f1276b84327087207bad445bcb7ed0556a164ff29bed9682d974f2a9e8ea`
+
+
+## XGBoost ETA Experiments
+- Experiments: 12 configurations
+- Validation: 20% holdout from training data
+- Early stopping: 50 rounds without validation improvement
+- Best parameters: `{"colsample_bytree": 0.8, "learning_rate": 0.03, "max_depth": 2, "min_child_weight": 3, "subsample": 0.8}`
+- Best iteration: 690
+- Best validation RMSE: 4.9048
+- Final test RMSE: 5.0137
+- Experiment log: `experiments/experiment_log.csv`
+- Saved challenger model: `models/eta_xgboost_pipeline.joblib`

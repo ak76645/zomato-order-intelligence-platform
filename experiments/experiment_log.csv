@@ -1,0 +1,14 @@
+run_id,status,model,parameters,best_iteration,validation_rmse,test_rmse
+XGB_01,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 2, ""min_child_weight"": 3, ""subsample"": 0.8}",690,4.904817877475728,
+XGB_02,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_child_weight"": 3, ""subsample"": 0.8}",359,4.911802405162496,
+XGB_03,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.08, ""max_depth"": 2, ""min_child_weight"": 5, ""subsample"": 1.0}",271,4.919120941649161,
+XGB_04,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 3, ""min_child_weight"": 3, ""subsample"": 0.8}",521,4.914055422824195,
+XGB_05,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 3, ""min_child_weight"": 3, ""subsample"": 0.8}",281,4.926889174699484,
+XGB_06,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""min_child_weight"": 5, ""subsample"": 1.0}",330,4.93993047818085,
+XGB_07,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 1.0, ""learning_rate"": 0.08, ""max_depth"": 3, ""min_child_weight"": 3, ""subsample"": 0.8}",171,4.9400070202006905,
+XGB_08,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 4, ""min_child_weight"": 3, ""subsample"": 0.8}",319,4.9394438596809485,
+XGB_09,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 5, ""subsample"": 0.8}",215,4.940389426666573,
+XGB_10,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.05, ""max_depth"": 4, ""min_child_weight"": 3, ""subsample"": 1.0}",189,4.965971621969131,
+XGB_11,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 1.0, ""learning_rate"": 0.08, ""max_depth"": 4, ""min_child_weight"": 3, ""subsample"": 0.8}",109,4.962010534532375,
+XGB_12,EXPERIMENT,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 5, ""min_child_weight"": 5, ""subsample"": 0.8}",272,4.946159435668255,
+FINAL,FINAL,XGBRegressor,"{""colsample_bytree"": 0.8, ""learning_rate"": 0.03, ""max_depth"": 2, ""min_child_weight"": 3, ""subsample"": 0.8}",690,4.904817877475728,5.013679035234612
